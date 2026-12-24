@@ -1,0 +1,14 @@
+{
+  "name": "Sproutly: plant care that follows the seasons",
+  "short_name": "Sproutly",
+  "description": "Know when to water, feed, mist and turn each plant. Care that follows the seasons, learns your home and plans for when you are away. Private and offline.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f1",
+  "theme_color": "#2f7d4f",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
