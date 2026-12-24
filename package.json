@@ -1,0 +1,11 @@
+{
+  "name": "sproutly",
+  "version": "1.0.0",
+  "description": "Plant care that follows the seasons: when to water, feed, mist and turn each plant, learned from your home, with a plan for when you are away. No account, no server, works offline.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "python3 -m http.server 8000"
+  }
+}
