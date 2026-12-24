@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eaf4ec"/><stop offset="1" stop-color="#d4ead9"/></linearGradient>
+    <linearGradient id="pot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d07a52"/><stop offset="1" stop-color="#b4603b"/></linearGradient>
+  </defs>
+  <rect width="1280" height="400" rx="28" fill="url(#bg)"/>
+  <circle cx="1130" cy="70" r="130" fill="#f2c14e" opacity=".18"/>
+
+  <!-- Monstera -->
+  <g transform="translate(880 70)">
+    <path d="M120 190V90M120 160 60 120M120 150l60-40" stroke="#2a6e3f" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M60 120c-45 5-65-35-45-70 40 0 60 30 45 70z" fill="#3f9a5b"/>
+    <path d="M180 110c45 5 65-35 45-70-40 0-60 30-45 70z" fill="#3f9a5b"/>
+    <path d="M120 90c-35-15-40-55-5-85 35 25 35 65 5 85z" fill="#4fae6b"/>
+    <path d="M30 65l20 15M210 55l-20 15M115 45l5 25" stroke="#eaf4ec" stroke-width="6" stroke-linecap="round"/>
+    <path d="M50 190h140l-17 100a14 14 0 0 1-14 12H81a14 14 0 0 1-14-12z" fill="url(#pot)"/>
+    <rect x="40" y="180" width="160" height="28" rx="9" fill="#b9663f"/>
+  </g>
+  <!-- Cactus -->
+  <g transform="translate(1090 170)">
+    <rect x="35" y="0" width="40" height="120" rx="20" fill="#3f9a5b" stroke="#2a6e3f" stroke-width="3"/>
+    <path d="M35 70H18a10 10 0 0 1-10-10V35a9 9 0 0 1 18 0v18h9zM75 55h17V30a9 9 0 0 1 18 0v26a14 14 0 0 1-14 14H75z" fill="#3f9a5b" stroke="#2a6e3f" stroke-width="3"/>
+    <circle cx="55" cy="2" r="8" fill="#e889a8"/>
+    <path d="M15 112h80l-9 82a8 8 0 0 1-8 7H32a8 8 0 0 1-8-7z" fill="#d2a25c"/>
+    <rect x="8" y="104" width="94" height="20" rx="7" fill="#bf8f48"/>
+  </g>
+  <!-- Watering drop -->
+  <path d="M845 120c18 24 30 41 30 57a30 30 0 0 1-60 0c0-16 12-33 30-57z" fill="#2f7fc1" opacity=".85"/>
+
+  <g transform="translate(72 0)">
+    <g transform="translate(0 78)" fill="none" stroke="#2f7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M36 80V44"/>
+      <path d="M36 48c-2-16-14-26-30-24 0 16 12 26 30 24zM36 42c2-16 14-26 30-24 0 16-12 26-30 24z"/>
+      <path d="M14 68h44l-5 18H19z"/>
+    </g>
+    <text x="96" y="150" font-size="72" font-weight="800" fill="#1e2a20">Sproutly</text>
+    <text x="0" y="212" font-size="30" fill="#3d5341">Know exactly when each plant needs you.</text>
+    <g font-size="20" font-weight="600" fill="#2f7d4f">
+      <rect x="0" y="252" width="232" height="44" rx="22" fill="#ffffff"/><text x="22" y="281">Follows the seasons</text>
+      <rect x="246" y="252" width="224" height="44" rx="22" fill="#ffffff"/><text x="268" y="281">Learns your home</text>
+      <rect x="484" y="252" width="232" height="44" rx="22" fill="#ffffff"/><text x="506" y="281">Plans for trips away</text>
+    </g>
+    <text x="0" y="340" font-size="20" fill="#5d6b5f">Offline · English, Français, العربية · No account</text>
+  </g>
+</svg>
